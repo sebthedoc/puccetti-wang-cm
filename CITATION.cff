@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or proof package, please cite it as below."
+title: "Dual Witness, Exact Certificates, and Mixed-Family Characterization for 3-Complete Mixability of Bounded Unimodal Distributions (arXiv:1512.03232)"
+version: "v1.0.0"
+date-released: "2026-12-29"
+license: "Apache-2.0"
+authors:
+  - family-names: "Sonntag"
+    given-names: "Sebastian"
+    affiliation: "Tampere University"
+keywords:
+  - "complete mixability"
+  - "bounded unimodal distributions"
+  - "dual witness"
+  - "exact rational verification"
+  - "Lean 4"
+references:
+  - type: article
+    title: "Extremal Dependence Concepts"
+    authors:
+      - family-names: "Puccetti"
+        given-names: "Giovanni"
+      - family-names: "Wang"
+        given-names: "Ruodu"
+    journal: "Statistical Science"
+    volume: 30
+    issue: 4
+    start: 485
+    end: 517
+    year: 2015
+    identifiers:
+      - type: other
+        value: "arXiv:1512.03232"
+        description: "arXiv preprint identifier"

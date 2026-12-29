@@ -1,0 +1,29 @@
+{
+  "title": "Dual Witness, Exact Certificates, and Mixed-Family Characterization for 3-Complete Mixability of Bounded Unimodal Distributions (arXiv:1512.03232)",
+  "upload_type": "software",
+  "description": "Self-contained proof report, exact rational verification script, Lean 4 core formalization, and independent gate review for three elementary results at n = 3 related to Section 5, Open Question (i) of Giovanni Puccetti and Ruodu Wang, \"Extremal Dependence Concepts\" (Statistical Science 30(4), 2015, pp. 485-517; arXiv:1512.03232). Includes a three-parameter universal dual witness Phi_{a,b,L} giving a necessary condition for 3-CM, exact rational non-3-CM certificates for bounded step unimodal densities and a strictly positive continuous piecewise-linear unimodal density satisfying the mean condition and Wang's shifted norm inequalities N_3, an exact necessary and sufficient characterization for the mixed uniform-plus-atom family (1 - p) U([0, 1]) + p delta_m, and a constructive sufficient condition for (1 - p) U([0, 1]) + p U([s, t]).",
+  "creators": [
+    {
+      "name": "Sonntag, Sebastian",
+      "affiliation": "Tampere University"
+    }
+  ],
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "publication_date": "2026-12-29",
+  "version": "v1.0.0",
+  "keywords": [
+    "complete mixability",
+    "bounded unimodal distributions",
+    "dual witness",
+    "exact rational verification",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1512.03232",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
