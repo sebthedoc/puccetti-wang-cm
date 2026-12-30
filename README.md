@@ -1,3 +1,5 @@
+> Priority note (30 December 2026). Prior work: the authors of the question had already observed, from numerical checks, that the known conditions are not sufficient (arXiv:1512.03232v3, Section 5, Open Question (i)). What is added here is the exact characterisation of the uniform-plus-atom family, exact certificates for three densities and Lean checks (the Wang-Wang theorem assumed).
+
 # Complete Mixability of Bounded Unimodal Distributions (n = 3)
 
 This standalone package contains a self-contained proof report, exact rational verification script, Lean 4 core formalization, and independent gate review for three partial and structural results at n = 3 addressing Section 5, Open Question (i) of:

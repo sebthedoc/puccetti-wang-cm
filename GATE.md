@@ -1,3 +1,5 @@
+> Priority note (30 December 2026). Prior work: the authors of the question had already observed, from numerical checks, that the known conditions are not sufficient (arXiv:1512.03232v3, Section 5, Open Question (i)). What is added here is the exact characterisation of the uniform-plus-atom family, exact certificates for three densities and Lean checks (the Wang-Wang theorem assumed).
+
 # Gate Review: Complete Mixability of Bounded Unimodal Distributions (n = 3)
 
 Date: 2026-12-29
