@@ -10,6 +10,12 @@ The general open problem asking for full necessary and sufficient conditions for
 2. Exact rational analytic certificates certifying non-3-CM for explicit bounded step unimodal densities (`F_1`, `F_2`) and a strictly positive continuous piecewise-linear unimodal density (`f_3`) on `[0, 1]` with interior mean `mu in (1/3, 2/3)` that satisfies Wang's (2015) shifted norm inequalities `N_3`.
 3. Theorem 2 and Proposition 3: an exact necessary and sufficient 3-CM characterization of the mixed uniform-plus-atom unimodal family `F_{p,m} = (1 - p) U([0, 1]) + p delta_m` (`m = 1/2`, `p <= 1/3`, or `p = 1`), and a constructive logarithmic sufficient condition for the bounded-density family `(1 - p) U([0, 1]) + p U([s, t])`.
 
+## Lean 4 with Mathlib
+
+Lean 4 with Mathlib (v4.36.0; only propext, Classical.choice, Quot.sound) checks, for n = 3: the inequality for Phi_{a,b,L} and the resulting necessary condition for 3-complete mixability of laws with finite mean, which is strictly stronger than the mean condition; that the three bounded unimodal densities F_1, F_2, f_3 satisfy the mean condition and are not 3-completely mixable; that (1-p)U([0,1]) + p delta_m with p > 1/3, p < 1 and m != 1/2 is not 3-completely mixable; and, assuming the published Wang-Wang theorem on monotone densities (a hypothesis, not proved in Lean), the full 'if and only if' of Theorem 2 and the sufficient condition of Proposition 3. It does not solve the open problem of Puccetti and Wang.
+
+Not formalised: the Wang-Wang theorem, the shifted norm inequalities for L-infinity and general law-determined norms, the weak-topology remark without compact support, the Section 5 table except one example, the unimodality of F_{p,m}, and novelty. See `lean/PuccettiWang.lean` and `lean/STATEMENT.md`.
+
 ## Files
 
 - `PROOF.md`: complete mathematical statements, proofs, exact certificates, comparison table, and open directions.

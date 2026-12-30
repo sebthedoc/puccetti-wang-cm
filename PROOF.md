@@ -56,7 +56,7 @@ Origin of `Phi_{a,b,L}`: The piecewise-linear profile was read from the LP duals
 
 For comparison, the elementary step-function dual witness for disjoint intervals `A = [s, t]` and `B = [3 mu - 2t, 3 mu - 2s]` gives
   `1_A(x_1) + 1_A(x_2) + 1_A(x_3) - 1_B(x_1) - 1_B(x_2) - 1_B(x_3) <= 1`
-on `{x_1 + x_2 + x_3 = 3 mu}`, yielding the necessary condition `P(A) - P(B) <= 1/3`. For `F = (1 - p) U([0, 1]) + p U([s, t])` with `w = t - s` and `B subset [0, 1]` disjoint from `A`, this reads `p <= (1/3 + w)/(1 + w)`. Corollary 1 is strictly stronger (see Section 5).
+on `{x_1 + x_2 + x_3 = 3 mu}`, yielding the necessary condition `P(A) - P(B) <= 1/3`. For `F = (1 - p) U([0, 1]) + p U([s, t])` with `w = t - s` and `B subset [0, 1]` disjoint from `A`, this reads `p <= (1/3 + w)/(1 + w)`. On the cases tabulated in Section 5 where A and B are disjoint, the optimised Phi bound is smaller than this step bound.
 
 ## 4. Exact Analytic Certificates for Non-3-CM Bounded Unimodal Densities
 
@@ -84,7 +84,7 @@ All integrals below are evaluated in exact rational arithmetic in `lean/Puccetti
    - On `[1/10, 2/10]`: setting `u = v - 1/10`, `Phi = 10u - 1`, `tri = 10 - 100u`, integral `= -1/3`.
    - Thus `E_{tri}[Phi(X - 3/5)] = -2/3`.
    - Total: `E[Phi(X - 3/5)] = (1/2)(7/20) + (1/2)(-2/3) = -19/120` (approx `-0.158333`) `< 0`.
-   Hence `F_3` is not 3-CM. (Moreover, since `Phi_{a,b,L}` is bounded and continuous, any `C^infty` unimodal smoothing of `F_3` sufficiently close in weak topology is also not 3-CM.)
+   Hence `F_3` is not 3-CM. (Moreover, the set of 3-CM laws is weakly closed, so any C^infty unimodal smoothing of F_3 sufficiently close in weak topology is also not 3-CM. Paper argument, not formalised: if 3-CM laws tend weakly to F_3, their couplings are tight, so the centres are bounded, and a subsequential limit is a 3-CM coupling of F_3, a contradiction. In Lean this is proved only for supports in a fixed compact interval.)
 
 ## 5. Comparison on (1 - p) U([0, 1]) + p U([m - w/2, m + w/2])
 
