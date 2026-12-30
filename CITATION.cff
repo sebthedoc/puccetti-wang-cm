@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or proof package, please cite it as below."
 title: "Dual Witness, Exact Certificates, and Mixed-Family Characterization for 3-Complete Mixability of Bounded Unimodal Distributions (arXiv:1512.03232)"
-version: "v1.0.0"
-date-released: "2026-12-29"
+version: "v1.1.0"
+date-released: "2026-12-30"
 license: "Apache-2.0"
 authors:
   - family-names: "Sonntag"

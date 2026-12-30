@@ -23,6 +23,7 @@ Not formalised: the Wang-Wang theorem, the shifted norm inequalities for L-infin
 - `PROOF.md`: complete mathematical statements, proofs, exact certificates, comparison table, and open directions.
 - `GATE.md`: independent mathematical, literature, and reproducibility review (verdict: PASS).
 - `verify_exact.py`: Python verification script using `fractions.Fraction` for `F_1`, `F_2`, and `E_{U([0,1])}[Phi]`, plus numerical cross-checks for the continuous triangle bump and `w -> 0^+` limit.
+- `lean/PuccettiWang.lean`: Lean 4 with Mathlib (the Wang-Wang theorem assumed), described above.
 - `lean/PuccettiWangCM.lean`: pure Lean 4 core formalization (zero Mathlib imports, zero `sorry`, zero `admit`, zero `native_decide`) of Lemma 1 over `Int` and `Rat`, and all exact rational counterexample evaluations.
 - `lean/README.md`: contents, compilation instructions, and `#print axioms` audit for `lean/PuccettiWangCM.lean`.
 - `CITATION.cff`: citation metadata.

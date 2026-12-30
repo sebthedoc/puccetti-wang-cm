@@ -144,6 +144,7 @@ which is non-increasing on `[0, 1]` with maximum `h(0) = (1/(t - s)) ln((3 mu - 
 ## 7. Reproducibility
 
 - `verify_exact.py`: exact rational arithmetic verification of `F_1`, `F_2`, `E_{U([0,1])}[Phi]`, and step witnesses, plus numerical cross-checks of `E_{tri}[Phi]` and the `w -> 0^+` limit.
+- `lean/PuccettiWang.lean`: Lean 4 with Mathlib formalisation (the Wang-Wang theorem assumed).
 - `lean/PuccettiWangCM.lean`: pure Lean 4 core formalization of Lemma 1 (over `Int` and `Rat`) and all exact rational evaluations including `F_1`, `F_2`, and `f_3`.
 
 ## 8. Open Directions

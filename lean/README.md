@@ -2,6 +2,8 @@
 
 Pure Lean 4 core formalization (zero Mathlib imports, zero `sorry`, zero `admit`, zero `native_decide`) of Lemma 1 and the exact rational counterexample evaluations from `PROOF.md` and `verify_exact.py` (Puccetti and Wang 2015, Statistical Science 30(4), pp. 485-517, `arXiv:1512.03232`, Section 5, Open Question (i)).
 
+The larger file, `PuccettiWang.lean` (Lean 4 with Mathlib), is described in `STATEMENT.md`. The rest of this page concerns the core-only file.
+
 File: `PuccettiWangCM.lean`
 
 ## Contents
